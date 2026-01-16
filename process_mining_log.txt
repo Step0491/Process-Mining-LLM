@@ -1,0 +1,49 @@
+=== ANALISI OTTIMIZZATA (7 CATEGORIE) CON METRICHE E ATTRIBUTI ===
+
+
+--- ANALISI DEI COMPORTAMENTI RILEVATI ---
+Volume 'OTHER' ridotto al: 41.4%
+
+PERCORSI DI ACQUISTO PIÙ FREQUENTI:
+   OTHER -> HOME DECOR: 1169 transazioni
+   HOME DECOR -> OTHER: 1116 transazioni
+   OTHER -> KITCHEN & DINING: 1041 transazioni
+   KITCHEN & DINING -> OTHER: 978 transazioni
+   OTHER -> BAGS: 544 transazioni
+
+CATEGORIE CON MASSIMA FIDELIZZAZIONE (Loop):
+   OTHER: 3942 acquisti ripetuti
+   HOME DECOR: 1339 acquisti ripetuti
+   KITCHEN & DINING: 942 acquisti ripetuti
+
+--- ANALISI ATTRIBUTI (CASE / EVENT) ---
+Numero totale di casi: 3061
+Numero totale di eventi: 20910
+
+CASE ATTRIBUTE: CustomerID
+We obtain 3061 cases and 20910 events associated.
+This means the 'CustomerID' attribute concerns 3061 cases and affects 20910 events.
+
+EVENT ATTRIBUTE: Category
+We obtain 3061 cases and 20910 events associated.
+This means the 'Category' attribute concerns 3061 cases and affects 20910 events.
+
+--- PERFORMANCE DEGLI ALGORITMI (METRICHE) ---
+
+[ALPHA MINER]
+ - Fitness: 0.2554
+ - Precision: 1.0000
+ - Generalization: 0.9664
+ - Simplicity: 0.4545
+
+[HEURISTIC MINER]
+ - Fitness: 0.9998
+ - Precision: 0.5385
+ - Generalization: 0.8698
+ - Simplicity: 0.4333
+
+[INDUCTIVE MINER]
+ - Fitness: 1.0000
+ - Precision: 0.5354
+ - Generalization: 0.9585
+ - Simplicity: 0.6333

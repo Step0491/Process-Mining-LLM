@@ -1,0 +1,12 @@
+=== NUOVA SESSIONE: LLM_CONVERSATION ===
+
+UTENTE: ciao
+--------------------------------------------------
+AI:
+Ciao, sono pronto ad analizzare il log di Process Mining relativo al dataset
+E-commerce. Il log fornisce informazioni sui comportamenti dei clienti, sui
+percorsi di acquisto più frequenti e sulle categorie con maggiore fedeltà. Sono
+anche presenti metriche sugli algoritmi di mining utilizzati, come Alpha Miner,
+Heuristic Miner e Inductive Miner. Qual è la specifica domanda o aspetto che
+desideri approfondire?
+--------------------------------------------------
